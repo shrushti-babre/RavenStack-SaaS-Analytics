@@ -1,0 +1,4 @@
+plan_tier,total_subscriptions,churned,churn_rate
+Basic,1602,152,9.488139825218477
+Enterprise,1723,172,9.982588508415555
+Pro,1675,162,9.671641791044776
